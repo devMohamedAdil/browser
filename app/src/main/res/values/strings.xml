@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">حاجب المواقع</string>
+    <string name="home">الرئيسية</string>
+    <string name="addsite">اضافة موقع</string>
+    <string name="delete_all">حذف كل السجل</string>
+    <string name="user">مستحدم</string>
+    <string name="getpermission">منح الصلاحية</string>
+    <string name="open">فتح</string>
+    <string name="close">قفل</string>
+    <string name="addurl">اضافة عنوان موقع</string>
+    <string name="add">اضافة</string>
+    <string name="edit">تعديل</string>
+    <string name="ok">تم</string>
+    <string name="complete">الرجاء اضافة موقع</string>
+    <!--Login and Registeration-->
+    <string name="welcomelogin">مرحبا بك</string>
+    <string name="logintext">عليك تسجيل الدخول اولا</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="phone_num">رقم الهاتف</string>
+    <string name="name">الاسم</string>
+    <string name="password">كلمة المرور</string>
+    <string name="password2">اعد كتابة كلمة المرور</string>
+    <string name="login">تسجيل دخول</string>
+    <string name="signup">تسجيل</string>
+    <string name="passwordmatch">كلمة المرور غير متطابقة.  حاول مره اخرى</string>
+    <string name="regisersuccess">تم التسجيل بنجاح</string>
+    <string name="logsuccess">تم تسجيل الدخول بنجاح</string>
+    <string name="regfail">حدث خطأ ما، فشلت عملية التسجيل!</string>
+    <string name="logfail">حدث خطأ ما، فشلت عملية تسجيل الدخول!</string>
+    <string name="registering">جاري التسجيل ...</string>
+    <string name="logining">جاري التحميل ...</string>
+    <string name="userexist">المستخدم موجود مسبقا</string>
+    <string name="succadd">تمت الاضافة بنجاح</string>
+    <string name="erradd">حدث خطأ ما، فشلت عملية الاضافة!</string>
+    <string name="complete2">الرجاء ادخال البيانات</string>
+    <string name="block">تم دخول موقع محظور: </string>
+    <string name="succdel">تمت عماية الحذف بنجاح</string>
+    <string name="errdel">حدث خطأ ما، فشلت عملية الحذف!</string>
+<!--    Send SMS-->
+    <string name="succ_sms">تم ارسال الرسالة:</string>
+    <string name="error_sms">فشل ارسال الرسالة</string>
+
+    //save login
+    <string name="pref_file">com.mrcode.myapplication.preference_file</string>
+    <string name="pref_register_status">com.mrcode.myapplication.preference_register_status</string>
+    <string name="pref_user_name">com.mrcode.myapplication.preference_user_name</string>
+    <string name="pref_phone">com.mrcode.myapplication.preference_phone</string>
+
+
+
+</resources>

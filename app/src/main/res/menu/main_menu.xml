@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:title="">
+        <menu>
+        </menu>
+    </item>
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/home"
+            android:title="@string/home"
+            app:showAsAction="never"
+            android:icon="@drawable/ic_home_black_24dp"/>
+        <item
+            android:id="@+id/addcase"
+            android:title="@string/addsite"
+            android:icon="@drawable/ic_baseline_add_circle_outline_24"/>
+        <item
+            android:id="@+id/delteAll"
+            android:title="@string/delete_all"
+            app:showAsAction="never"
+            android:icon="@drawable/ic_baseline_delete_outline_24"/>
+
+    </group>
+
+</menu>
